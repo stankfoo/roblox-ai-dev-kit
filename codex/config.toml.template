@@ -1,0 +1,10 @@
+# OpenAI Codex CLI - Roblox Studio MCP Configuration (Windows)
+# Place at %USERPROFILE%\.codex\config.toml (or run .\install-codex.ps1)
+
+[mcp_servers.roblox_studio]
+command = "node"
+args = ["<USERPROFILE>\\.codex\\scripts\\roblox-studio-mcp.mjs"]
+
+# macOS alternative:
+# [mcp_servers.roblox_studio]
+# command = "/Applications/RobloxStudio.app/Contents/MacOS/StudioMCP"

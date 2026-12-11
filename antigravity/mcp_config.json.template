@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "Roblox_Studio": {
+      "command": "node",
+      "args": [
+        "<USERPROFILE>\\.gemini\\config\\scripts\\roblox-studio-mcp.mjs"
+      ]
+    }
+  }
+}

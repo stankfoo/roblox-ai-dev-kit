@@ -1,0 +1,20 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
+*.log
+
+# Secrets / Local Env
+.env
+.env.*
+*.key
+
+# Build artifacts if tested inside repo
+build/
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+sourcemap.json
+Packages/

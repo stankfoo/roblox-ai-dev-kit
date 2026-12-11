@@ -1,0 +1,12 @@
+{
+  "name": "roblox-frontpage-craft",
+  "displayName": "Roblox Front-Page Craft & AI Studio Kit",
+  "version": "1.0.0",
+  "description": "Front-page Roblox aesthetics, Figma/reactive UI (Fusion, Vide, React-Lua), Blender/Cube 3D-4D PBR pipelines, Future lighting, layered VFX/audio game feel, and 2026 Rokit/Rojo/MCP pro workflows.",
+  "author": "Stanley",
+  "suggestedPrompts": [
+    "Upgrade this UI to Front-Page quality with responsive scaling, tactile springs, and hover/click SFX",
+    "Replace plastic studio lighting and flat parts with Future lighting, Atmosphere, ColorCorrection, and PBR materials",
+    "Set up a new pro Roblox project with Rokit, Rojo, Git, Studio MCP, and Front-Page visual standards"
+  ]
+}
