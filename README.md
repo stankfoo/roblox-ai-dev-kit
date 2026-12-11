@@ -41,7 +41,7 @@ Kit portátil e global com **2 plugins completos (31 skills + regras globais)**,
 ## Instalação no seu outro PC (Antigravity)
 
 ```powershell
-git clone <URL-DO-SEU-REPO> roblox-ai-dev-kit
+git clone https://github.com/stankfoo/roblox-ai-dev-kit.git
 cd roblox-ai-dev-kit
 powershell -ExecutionPolicy Bypass -File .\install-antigravity.ps1
 ```
@@ -53,7 +53,7 @@ Depois, reinicie ou recarregue o Antigravity. Os plugins ficam ativos globalment
 ## Instalação para seu amigo (OpenAI Codex CLI)
 
 ```powershell
-git clone <URL-DO-SEU-REPO> roblox-ai-dev-kit
+git clone https://github.com/stankfoo/roblox-ai-dev-kit.git
 cd roblox-ai-dev-kit
 powershell -ExecutionPolicy Bypass -File .\install-codex.ps1
 ```
@@ -81,10 +81,5 @@ codex
 
 ---
 
-## Como subir este repositório para o GitHub pela primeira vez
-Crie um repositório vazio no GitHub (ex.: `roblox-ai-dev-kit`) e execute dentro desta pasta:
-
-```powershell
-git remote add origin https://github.com/SEU_USUARIO/roblox-ai-dev-kit.git
-git push -u origin main
-```
+## Repositório no GitHub
+https://github.com/stankfoo/roblox-ai-dev-kit
